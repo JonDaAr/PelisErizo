@@ -1,0 +1,50 @@
+.movie-card {
+  background: var(--text-light);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.movie-card:hover {
+  transform: translateY(-5px);
+}
+
+.movie-poster {
+  width: 100%;
+  display: block;
+}
+
+.movie-info {
+  padding: 10px;
+}
+
+.movie-info h4 {
+  margin: 0;
+  font-size: 1rem;
+  color: var(--color-dark);
+}
+
+.movie-info p {
+  margin: 5px 0 0;
+  font-size: 0.85rem;
+  color: var(--color-dark);
+}
+
+.movie-actions {
+  display: flex;
+  justify-content: space-around;
+  padding: 8px;
+  border-top: 1px solid var(--border);
+  background: var(--color-light);
+}
+
+.movie-actions button {
+  border: none;
+  background: none;
+  font-size: 1.2rem;
+}
+
+.movie-actions button:hover {
+  color: var(--color-primary);
+}

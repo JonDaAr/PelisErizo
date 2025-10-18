@@ -1,0 +1,26 @@
+.buscar-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.buscar-form input {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+  outline: none;
+  width: 200px;
+}
+
+.buscar-form button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 6px;
+  background: var(--color-primary);
+  color: var(--text-light);
+  font-weight: bold;
+}
+
+.buscar-form button:hover {
+  background: var(--color-accent);
+}
